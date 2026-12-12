@@ -1,0 +1,138 @@
+<!--https://rmharden.github.io/wdd231-heritage-explorer/-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="BYU-Idaho | Fall 2026 | WDD 231: Web Frontend Development I | Brother Gerald Pierce | W14 Prove: Team Final | Heritage Explorer">
+    <meta name="author" content="Evan Adams and Rebekah Harden">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Explorer</title>
+
+        <!-- Open Graph (Facebook, LinkedIn, etc.)--> 
+     <meta property="og:type" content="website"> 
+     <meta property="og:title" content="Heritage Explorer"> 
+     <meta property="og:description" content="Family history and heritage exlorer app"> 
+     <meta property="og:url" content="https://rmharden.github.io/wdd231-heritage-explorer/ "> 
+     <meta property="og:image" content="images/social-preview-image.png"> 
+     
+    <!-- X Card --> 
+     <meta name="twitter:card" content="summary_large_image">
+     <meta name="twitter:title" content="Heritage Explorer"> 
+     <meta name="twitter:description" content="Family history and heritage exlorer app"> 
+     <meta name="twitter:url" content="https://rmharden.github.io/wdd231-heritage-explorer/ "> 
+     <meta name="twitter:image" content="images/social-preview-image.png">
+
+     <!-- One Favicon (ICO works everywhere)--> 
+    <link rel="icon" href="images/favicon.png"> 
+      <!-- One Apple Touch Icon (iOS home screen)--> 
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"> 
+     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer">  
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <script type="module" src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="site-logo">
+            <img src="images/tree.png" alt="">
+            <h1>Heritage<br>Explorer</h1>
+        </div>        
+        <nav class="navigation">
+            <button
+                class="menu-toggle"
+                aria-expanded="false"
+                aria-label="Toggle navigation menu"
+                aria-controls="main-nav">
+                ☰
+            </button>
+            
+            <ul class="main-nav" id="main-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="people.html">People</a></li>
+                <li><a href="pedigree.html">Pedigree</a></li>
+                <li><a href="family-group.html">Record</a></li>
+                <li><a href="heritage.html">Heritage</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section class="dashboard">
+            <div class="card stats-card">
+                <h2>Family Overview</h2>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h3 id="totalPeople">0</h3>
+                        <p>People</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3 id="totalGenerations">0</h3>
+                        <p>Generations</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3 id="totalGroups">0</h3>
+                        <p>Groups</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3 id="totalCountries">0</h3>
+                        <p>Countries</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <h2>Pedigree Preview</h2>
+                <div class="tree-preview">
+                    <div class="tree-level">
+                        <div class="tree-person">You</div>
+                    </div>
+                    <div class="tree-level">
+                        <div class="tree-person">Father</div>
+                        <div class="tree-person">Mother</div>
+                    </div>
+                    <div class="tree-level">
+                        <div class="tree-person">GF</div>
+                        <div class="tree-person">GM</div>
+                        <div class="tree-person">GF</div>
+                        <div class="tree-person">GM</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <h2>Heritage Estimate</h2>
+                <div class="chart-container">
+                    <div id="donutChart" class="donut-chart">
+                        <div class="donut-center">
+                            Heritage
+                        </div>
+                    </div>
+                    <ul id="heritageLegend">
+                        <li>United States - 40%</li>
+                        <li>Germany - 30%</li>
+                        <li>Ireland - 20%</li>
+                        <li>England - 10%</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
+
+<!-- Sources: -->
+
+<!--
+
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_responsive_navbar_dropdown
+https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp
+
+-->
+
+<!--
+AI Assistance:
+OpenAI. ChatGPT. Used as an AI tutor to explain HTML, CSS, JavaScript, mobile-first responsive design, and troubleshooting for the Heritage Explorer project. Responses were reviewed and applied by the project authors.
+https://chatgpt.com/
+Accessed December 10, 2026.
+-->
