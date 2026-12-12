@@ -1,0 +1,95 @@
+.navigation {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    list-style: none;
+    gap: 0;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    background-color: var(--white);
+    z-index: 10;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, .1);
+}
+
+.main-nav li {
+    padding: 0;
+    border-bottom: 1px solid var(--medium-gray);
+}
+
+.main-nav a {
+    display: block;
+    padding: 1rem;
+    text-decoration: none; 
+    color: var(--dark-gray);
+    margin-left: 20px;
+}
+
+/* "Menu" button */
+/*.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}*/
+
+/* hamburger button */
+.menu-toggle {
+    display: block;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+}
+.main-nav.responsive {
+    display: flex;
+}
+@media screen and (min-width: 768px) {
+    .navigation {
+        flex-direction: row;
+        justify-content: center;
+        margin-top: 2rem;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-nav {
+        display: flex;
+        position: static;
+        width: auto;
+        flex-direction: row;
+        gap: .5rem;
+        background-color: transparent;
+        box-shadow: none;
+    }
+    .main-nav a{
+        color: var(--white);
+    }
+    .main-nav li {
+        border-bottom: none;
+    }
+}
+
+/* Sources: */
+
+/*
+
+https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_responsive_navbar_dropdown
+
+
+*/

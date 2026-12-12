@@ -1,0 +1,22 @@
+.country-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+
+.country-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+.country-card:hover {
+    background-color: var(--light-green);
+}
+
+@media (min-width: 768px) {
+    .country-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

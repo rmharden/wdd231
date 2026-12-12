@@ -1,0 +1,14 @@
+.card {
+    background-color: var(--white);
+    border: 1px solid #d1d1d1;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, .1);
+}
+
+.stat-box {
+    text-align: center;
+    background-color: var(--light-green);
+    border-radius: 10px;
+    padding: .5rem;
+}

@@ -1,0 +1,75 @@
+<!-- https://ada23018.github.io/team-project-wdd231/ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="BYU-Idaho | Fall 2026 | WDD 231: Web Frontend Development I | Brother Gerald Pierce | W14 Prove: Team Final | Heritage Explorer">
+    <meta name="author" content="Evan Adams and Rebekah Harden">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Explorer</title>
+
+        <!-- Open Graph (Facebook, LinkedIn, etc.)--> 
+     <meta property="og:type" content="website"> 
+     <meta property="og:title" content="Heritage Explorer"> 
+     <meta property="og:description" content="Family history and heritage exlorer app"> 
+     <meta property="og:url" content="https://ada23018.github.io/team-project-wdd231/ "> 
+     <meta property="og:image" content="images/social-preview-image.png"> 
+     
+    <!-- X Card --> 
+     <meta name="twitter:card" content="summary_large_image">
+     <meta name="twitter:title" content="Heritage Explorer"> 
+     <meta name="twitter:description" content="Family history and heritage exlorer app"> 
+     <meta name="twitter:url" content="https://ada23018.github.io/team-project-wdd231/ "> 
+     <meta name="twitter:image" content="images/social-preview-image.png">
+
+     <!-- One Favicon (ICO works everywhere)--> 
+    <link rel="icon" href="images/favicon.png"> 
+      <!-- One Apple Touch Icon (iOS home screen)--> 
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"> 
+     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer">  
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/heritage.css">
+    <script type="module" src="js/heritage.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="site-logo">
+            <img src="images/tree.png" alt="">
+            <h1>Heritage<br>Explorer</h1>
+        </div>        
+        <nav class="navigation">
+            <button
+                class="menu-toggle"
+                aria-expanded="false"
+                aria-label="Toggle navigation menu"
+                aria-controls="main-nav">
+                ☰
+            </button>
+            
+            <ul class="main-nav" id="main-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="people.html">People</a></li>
+                <li><a href="pedigree.html">Pedigree</a></li>
+                <li><a href="family-group.html">Record</a></li>
+                <li><a href="heritage.html">Heritage</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section>
+            <h2>Countries of Origin</h2>
+            <div id="countryContainer" class="country-grid">
+            </div>
+        </section>
+        <dialog id="countryModal">
+            <h3 id="modalCountryName"></h3>
+            <p id="modalCountryInfo"></p>
+            <button class="button" id="closeModal">
+                Close
+            </button>
+        </dialog>
+    </main>
+</body>
+</html>
