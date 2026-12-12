@@ -1,0 +1,25 @@
+/* Shared modal styling */
+
+dialog {
+    border: none;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background-color: var(--white);
+    color: var(--dark-green);
+    max-width: 90%;
+    width: 500px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    margin: auto;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+/* Sources: */
+
+/*
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::backdrop
+https://www.w3schools.com/cssref/sel_backdrop.php
+
+*/

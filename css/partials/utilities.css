@@ -1,0 +1,42 @@
+form {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #a2bea6;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+form label {
+    margin-top: 0.75rem;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    padding: 0.65rem;
+    border: 1px solid #aab8c2;
+    border-radius: 5px;
+    font: inherit;
+    background-color: var(--white);
+    box-sizing: border-box;
+    width: 100%;
+    color: #3e673b;
+}
+
+form input:focus,
+form select:focus {
+    outline: 2px solid var(--text-green);
+    outline-offset: 1px;
+}
+
+.button {
+    padding: 0.75em 2em;
+    margin: 0;
+    margin-top: 10px;
+    background-color: var(--white);
+    color: var(--dark-green);
+    border: 2px solid var(--dark-green);
+    border-radius: 4px;
+    cursor: pointer;
+}
