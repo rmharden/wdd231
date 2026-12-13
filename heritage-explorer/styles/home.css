@@ -1,3 +1,19 @@
+.card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.cards {
+    /* Your existing card styling */
+    cursor: pointer;
+}
+
+.card-link:hover .cards {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+
 .dashboard {
     display: grid;
     gap: 1rem;

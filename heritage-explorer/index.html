@@ -51,69 +51,83 @@
             <ul class="main-nav" id="main-nav">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="people.html">People</a></li>
-                <li><a href="pedigree.html">Pedigree</a></li>
                 <li><a href="family-group.html">Record</a></li>
+                <li><a href="pedigree.html">Pedigree</a></li>
                 <li><a href="heritage.html">Heritage</a></li>
             </ul>
         </nav>
     </header>
     <main id="main-content">
+        <h2>Record Your Heritage</h2>
         <section class="dashboard">
-            <div class="card stats-card">
-                <h2>Family Overview</h2>
-                <div class="stats-grid">
-                    <div class="stat-box">
-                        <h3 id="totalPeople">0</h3>
-                        <p>People</p>
-                    </div>
-                    <div class="stat-box">
-                        <h3 id="totalGenerations">0</h3>
-                        <p>Generations</p>
-                    </div>
-                    <div class="stat-box">
-                        <h3 id="totalGroups">0</h3>
-                        <p>Groups</p>
-                    </div>
-                    <div class="stat-box">
-                        <h3 id="totalCountries">0</h3>
-                        <p>Countries</p>
-                    </div>
+            <a href="people.html" class="card-link">
+                <div class="card">
+                    <img src="images/pexels-thiago-jose-amaral-3362454-6274899.jpg" alt="Image of historic family photos.">
+                    <p>"And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord."<br>(Luke 1:17, KJV)</p>
                 </div>
-            </div>
-            <div class="card">
-                <h2>Pedigree Preview</h2>
-                <div class="tree-preview">
-                    <div class="tree-level">
-                        <div class="tree-person">You</div>
-                    </div>
-                    <div class="tree-level">
-                        <div class="tree-person">Father</div>
-                        <div class="tree-person">Mother</div>
-                    </div>
-                    <div class="tree-level">
-                        <div class="tree-person">GF</div>
-                        <div class="tree-person">GM</div>
-                        <div class="tree-person">GF</div>
-                        <div class="tree-person">GM</div>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <h2>Heritage Estimate</h2>
-                <div class="chart-container">
-                    <div id="donutChart" class="donut-chart">
-                        <div class="donut-center">
-                            Heritage
+            </a>
+            <a href="family-group.html" class="card-link">
+                <div class="card stats-card">
+                    <h2>Family Overview</h2>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <h3 id="totalPeople">0</h3>
+                            <p>People</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 id="totalGenerations">0</h3>
+                            <p>Generations</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 id="totalGroups">0</h3>
+                            <p>Groups</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 id="totalCountries">0</h3>
+                            <p>Countries</p>
                         </div>
                     </div>
-                    <ul id="heritageLegend">
-                        <li>United States - 40%</li>
-                        <li>Germany - 30%</li>
-                        <li>Ireland - 20%</li>
-                        <li>England - 10%</li>
-                    </ul>
                 </div>
-            </div>
+            </a>
+            <a href="pedigree.html" class="card-link">
+                <div class="card">
+                    <h2>Pedigree Preview</h2>
+                    <div class="tree-preview">
+                        <div class="tree-level">
+                            <div class="tree-person">You</div>
+                        </div>
+                        <div class="tree-level">
+                            <div class="tree-person">Father</div>
+                            <div class="tree-person">Mother</div>
+                        </div>
+                        <div class="tree-level">
+                            <div class="tree-person">GF</div>
+                            <div class="tree-person">GM</div>
+                            <div class="tree-person">GF</div>
+                            <div class="tree-person">GM</div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="heritage.html" class="card-link">
+                <div class="card">
+                    <h2>Heritage Estimate</h2>
+                    <div class="chart-container">
+                        <div id="donutChart" class="donut-chart">
+                            <div class="donut-center">
+                                Heritage
+                            </div>
+                        </div>
+                        <ul id="heritageLegend">
+                            <li>United States - 40%</li>
+                            <li>Germany - 30%</li>
+                            <li>Ireland - 20%</li>
+                            <li>England - 10%</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
         </section>
     </main>
 </body>
