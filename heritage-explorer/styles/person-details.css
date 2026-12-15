@@ -108,7 +108,10 @@
     text-align: center;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
-
+#modal-content a {
+    text-decoration: none;
+    color: inherit;
+}
 #modal-content .close-button {
     position: absolute;
     top: 0.5rem;
