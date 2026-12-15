@@ -1,5 +1,5 @@
 import { enableNavigation } from "./navigation.mjs";
-import { loadCountries, getCountries, getCountryName } from "./birth-countries.mjs";
+import { loadCountries, getCountries, getCountryName } from "./countries.mjs";
 
 let countries = [];
 
