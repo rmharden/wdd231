@@ -1,7 +1,7 @@
 let countries = [];
 
 export async function loadCountries() {
-    const response = await fetch("data/birth-countries.json");
+    const response = await fetch("data/countries.json");
 
     if (response.ok) {
         countries = await response.json();

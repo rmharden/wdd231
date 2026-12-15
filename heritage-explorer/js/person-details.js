@@ -5,7 +5,7 @@ import { loadPeople, savePeople } from "./people-storage.mjs";
 let countries = [];
 
 async function loadCountries() {
-    const response = await fetch("data/birth-countries.json");
+    const response = await fetch("data/countries.json");
     countries = await response.json();
 }
 function getCountryName(countryValue) {

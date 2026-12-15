@@ -3,7 +3,7 @@ import { enableNavigation } from "./navigation.mjs";
 export function initHeritage() {
     async function loadHeritageCountries() {
         const response =
-            await fetch("data/countries.json");
+            await fetch("data/evan-countries.json");
         const countries =
             await response.json();
         const container =
