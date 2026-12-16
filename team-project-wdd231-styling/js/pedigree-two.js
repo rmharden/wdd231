@@ -1,5 +1,5 @@
 import { loadPeople } from "./people-storage.mjs";
-import { findPersonById } from "./people-find-id.mjs";
+import { populatePeopleDropdown } from "./people-dropdown.mjs";
 import { searchPeople } from "./people-search.mjs";
 import { sortPeople } from "./people-sort.mjs";
 import { loadCountries, getCountries } from "./birth-countries.mjs";
