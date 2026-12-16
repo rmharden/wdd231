@@ -35,9 +35,10 @@ export function initPersonDetails() {
     }
 
     populateSpouseSelect();
+    populateParentSelects();
     fillForm(selectedPerson);
     renderPerson(selectedPerson);
-
+    
     const submitModal = document.querySelector("#submit-message");
     const closeButton = document.querySelector(".close-button");
 
@@ -71,6 +72,9 @@ export function initPersonDetails() {
         selectedPerson.christeningCity = document.querySelector("#christeningCity").value;
         selectedPerson.christeningState = document.querySelector("#christeningState").value;
         selectedPerson.christeningCountry = document.querySelector("#christeningCountry").value;
+
+        selectedPerson.fatherId = document.querySelector("#father").value;
+        selectedPerson.motherId = document.querySelector("#mother").value;
 
         selectedPerson.marriageDate = document.querySelector("#marriageDate").value;
         selectedPerson.marriageCity = document.querySelector("#marriageCity").value;
@@ -169,6 +173,32 @@ export function initPersonDetails() {
             spouse.value = selectedPerson.spouseIds[0];
         }
     }
+
+    function populateParentSelects() {
+        const father = document.querySelector("#father");
+        const mother = document.querySelector("#mother");
+
+        if (!father || !mother) {
+            return;
+        }
+
+        people.forEach(function (person) {
+            // A person cannot be their own parent.
+            if (person.id === selectedPerson.id) {
+                return;
+            }
+
+            const fatherOption = document.createElement("option");
+            fatherOption.value = person.id;
+            fatherOption.textContent = `${person.firstName} ${person.lastName}`;
+            father.appendChild(fatherOption);
+
+            const motherOption = document.createElement("option");
+            motherOption.value = person.id;
+            motherOption.textContent = `${person.firstName} ${person.lastName}`;
+            mother.appendChild(motherOption);
+        });
+    }
 }
 
 function fillForm(person) {
@@ -196,6 +226,17 @@ function fillForm(person) {
     document.querySelector("#christeningCity").value = person.christeningCity || "";
     document.querySelector("#christeningState").value = person.christeningState || "";
     setCountryValue(document.querySelector("#christeningCountry"), person.christeningCountry);
+
+    const fatherSelect = document.querySelector("#father");
+    const motherSelect = document.querySelector("#mother");
+
+    if (fatherSelect) {
+        fatherSelect.value = person.fatherId || "";
+    }
+
+    if (motherSelect) {
+        motherSelect.value = person.motherId || "";
+    }
 
     document.querySelector("#marriageDate").value = person.marriageDate || "";
     document.querySelector("#marriageCity").value = person.marriageCity || "";

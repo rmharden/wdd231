@@ -129,8 +129,6 @@
 
     /* Children table heading keeps the original green bar */
     thead th {
-        background-color: #628e28 !important;
-        color: #fff !important;
         print-color-adjust: exact;
         -webkit-print-color-adjust: exact;
     }
