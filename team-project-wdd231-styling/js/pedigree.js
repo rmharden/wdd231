@@ -30,3 +30,7 @@ export function initPedigree() {
         dateElement.textContent = `Printed: ${new Date().toLocaleDateString()}`;
     }
 }
+
+function displayPedigree(selectedPerson, People) {
+    
+}
