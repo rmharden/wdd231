@@ -1,5 +1,44 @@
 import { loadPeople, sortPeople } from "./storage.js";
 import { populatePeopleDropdown } from "./people-dropdown.mjs";
+
+
+export function initPedigree() {
+    const personSelect = document.querySelector("#person-choice");
+
+    if (!personSelect) {
+        return;
+    }
+
+    const people = loadPeople().slice().sort(sortPeople);
+
+    function getPerson(id) {
+        return people.find(function (person) {
+            return person.id === id;
+        });
+    }
+
+    populatePeopleDropdown(personSelect, people);
+
+    personSelect.addEventListener("change", function () {
+        const selectedPerson = people.find(function (person) {
+            return person.id === personSelect.value;
+        });
+
+        if (!selectedPerson) {
+            return;
+        }
+
+        /*displayPedigree(selectedPerson, getPerson);*/
+        console.log(selectedPerson);
+    });
+
+    const dateElement = document.querySelector("#todaysDate");
+
+    if (dateElement) {
+        dateElement.textContent = `Printed: ${new Date().toLocaleDateString()}`;
+    }
+}
+
 /*import { getCountryName } from "./data.js";*/
 
 /*const dateOptions = {
@@ -103,44 +142,6 @@ function formatPlace(city, state, countryValue) {
 
     return place;
 }*/
-
-
-export function initPedigree() {
-    const personSelect = document.querySelector("#person-choice");
-
-    if (!personSelect) {
-        return;
-    }
-
-    const people = loadPeople().slice().sort(sortPeople);
-
-    function getPerson(id) {
-        return people.find(function (person) {
-            return person.id === id;
-        });
-    }
-
-    populatePeopleDropdown(personSelect, people);
-
-    personSelect.addEventListener("change", function () {
-        const selectedPerson = people.find(function (person) {
-            return person.id === personSelect.value;
-        });
-
-        if (!selectedPerson) {
-            return;
-        }
-
-        /*displayPedigree(selectedPerson, getPerson);*/
-        console.log(selectedPerson);
-    });
-
-    const dateElement = document.querySelector("#todaysDate");
-
-    if (dateElement) {
-        dateElement.textContent = `Printed: ${new Date().toLocaleDateString()}`;
-    }
-}
 
 /*function displayPedigree(selectedPerson, getPerson) {
     const person1 = selectedPerson;
