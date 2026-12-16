@@ -1,29 +1,41 @@
 import { loadPeople, sortPeople } from "./storage.js";
 import { populatePeopleDropdown } from "./people-dropdown.mjs";
-import { getCountryName } from "./data.js";
+/*import { getCountryName } from "./data.js";*/
 
-const dateOptions = {
+/*const dateOptions = {
     day: "numeric",
     month: "long",
     year: "numeric"
 };
 
+
 function formatBirthDate(person) {
-    if (!person || !person.birthYear || !person.birthMonth || !person.birthDay) {
+    if (!person || !person.birthYear) {
         return "Unknown";
+    }
+
+    if (!person.birthMonth) {
+        return person.birthYear;
     }
 
     const birthDate = new Date(
         person.birthYear,
         person.birthMonth - 1,
-        person.birthDay
+        person.birthDay || 1
     );
+
+    if (!person.birthDay) {
+        return birthDate.toLocaleDateString("en-GB", {
+            month: "long",
+            year: "numeric"
+        });
+    }
 
     return birthDate.toLocaleDateString("en-GB", dateOptions);
 }
 
-function formatDate(person, dateValue) {
-    if (!person || !dateValue) {
+function formatDate(dateValue) {
+    if (!dateValue) {
         return "Unknown";
     }
 
@@ -32,24 +44,66 @@ function formatDate(person, dateValue) {
     return date.toLocaleDateString("en-GB", dateOptions);
 }
 
-const birthPlace = document.querySelector(".person-one li:nth-child(2)");
-
-if (birthPlace) {
-    birthPlace.textContent = `Birthplace: ${formatPlace(
-        person1,
-        person1.birthCity,
-        person1.birthState,
-        person1.birthCountry
-    )}`;
-}
-
 function fullName(person) {
     if (!person) {
         return "Unknown";
     }
 
-    return `${person.firstName} ${person.lastName}`;
+    let name = "";
+
+    if (person.firstName) {
+        name = person.firstName;
+    }
+
+    if (person.lastName) {
+        if (name) {
+            name += " ";
+        }
+
+        name += person.lastName;
+    }
+
+    if (!name) {
+        return "Unknown";
+    }
+
+    return name;
 }
+
+function formatPlace(city, state, countryValue) {
+    let place = "";
+
+    if (city) {
+        place = city;
+    }
+
+    if (state) {
+        if (place) {
+            place += ", ";
+        }
+
+        place += state;
+    }
+
+    if (countryValue) {
+        const country = getCountryName(countryValue);
+
+        if (country && country !== "Unknown") {
+            if (place) {
+                place += ", ";
+            }
+
+            place += country;
+        }
+    }
+
+    if (!place) {
+        return "Unknown";
+    }
+
+    return place;
+}*/
+
 
 export function initPedigree() {
     const personSelect = document.querySelector("#person-choice");
@@ -77,7 +131,8 @@ export function initPedigree() {
             return;
         }
 
-        displayPedigree(selectedPerson, getPerson);
+        /*displayPedigree(selectedPerson, getPerson);*/
+        console.log(selectedPerson);
     });
 
     const dateElement = document.querySelector("#todaysDate");
@@ -87,7 +142,7 @@ export function initPedigree() {
     }
 }
 
-function displayPedigree(selectedPerson, getPerson) {
+/*function displayPedigree(selectedPerson, getPerson) {
     const person1 = selectedPerson;
 
     const spouse = person1.spouseIds && person1.spouseIds.length > 0
@@ -115,78 +170,7 @@ function displayPedigree(selectedPerson, getPerson) {
     const person14 = person7 ? getPerson(person7.fatherId) : null;
     const person15 = person7 ? getPerson(person7.motherId) : null;
 
-    const personName = document.querySelector(".person-one p:first-child");
-
-    if (personName) {
-        personName.textContent = `1 ${fullName(person1)}`;
-    }
-
-    const birthDate = document.querySelector(".person-one li:nth-child(1)");
-
-    if (birthDate) {
-        birthDate.textContent = `Birth: ${formatBirthDate(person1)}`;
-    }
-
-    const birthPlace = document.querySelector(".person-one li:nth-child(2)");
-
-    formatPlace(
-        person1,
-        person1.birthCity,
-        person1.birthState,
-        person1.birthCountry
-    )
-
-    const marriageDate = document.querySelector(".person-one li:nth-child(3)");
-
-    if (marriageDate) {
-        marriageDate.textContent = `Marriage: ${formatDate(person1, person1.marriageDate)}`;
-    }
-    const marriagePlace = document.querySelector(".person-one li:nth-child(4)");
-
-    if (marriagePlace) {
-        marriagePlace.textContent = `Marriage place: ${formatPlace(
-            person1,
-            person1.marriageCity,
-            person1.marriageState,
-            person1.marriageCountry
-        )}`;
-    }
-    const deathDate = document.querySelector(".person-one li:nth-child(5)");
-
-    if (deathDate) {
-        deathDate.textContent = `Death: ${formatDate(person1, person1.deathDate)}`;
-    }
-    const deathPlace = document.querySelector(".person-one li:nth-child(6)");
-
-    if (deathPlace) {
-        deathPlace.textContent = `Death place: ${formatPlace(
-            person1,
-            person1.deathCity,
-            person1.deathState,
-            person1.deathCountry
-        )}`;
-    }
-    const fatherName = document.querySelector(".person-two p:first-child");
-
-    if (fatherName) {
-        fatherName.textContent = `2 ${fullName(person2)}`;
-    }
-    const fatherBirthDate = document.querySelector(".person-two li:nth-child(1)");
-
-    if (fatherBirthDate) {
-        fatherBirthDate.textContent = `Birth: ${formatBirthDate(person2)}`;
-    }
-    const fatherBirthPlace = document.querySelector(".person-two li:nth-child(2)");
-
-    if (fatherBirthPlace) {
-        fatherBirthPlace.textContent = `Birthplace: ${formatPlace(
-            person2,
-            person2 ? person2.birthCity : "",
-            person2 ? person2.birthState : "",
-            person2 ? person2.birthCountry : ""
-        )}`;
-    }
-}
+}*/
 
 /* Sources: */
 
