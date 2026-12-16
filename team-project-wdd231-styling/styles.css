@@ -1,11 +1,16 @@
 /* Heritage Explorer global styles */
 
 :root {
-    --color-deep-walnut: #4c2e05;
-    --color-dusty-olive: #7a8450;
-    --color-dry-sage: #aebd93;
-    --color-celadon: #bee7b8;
-    --color-rosy-granite: #95969d;
+    /*--color-deep-walnut: #4c2e05;*/
+    --color-deep-walnut: darkgreen;
+    /*--color-dusty-olive: #7a8450;*/
+    --color-dusty-olive: #273f1f;
+    /*--color-dry-sage: #aebd93;*/
+    --color-celadon:rgb(255, 255, 255);
+    /*--color-dry-sage: #bee7b8;*/
+    --color-dry-sage: #a8cea3;
+    --color-rosy-granite: rgb(44, 96, 16);
+    /*--color-rosy-granite: #95969d;*/
 
     --bg-color: var(--color-celadon);
     --surface-color: var(--color-dry-sage);
@@ -30,7 +35,6 @@
 * {
     box-sizing: border-box;
 }
-
 body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
@@ -788,7 +792,7 @@ dialog {
 }
 
 dialog::backdrop {
-    background-color: rgba(76, 46, 5, 0.55);
+    background-color: rgba(0, 0, 0, 0.311);
 }
 
 dialog h3 {
@@ -823,7 +827,7 @@ dialog h3 {
     align-items: center;
     justify-content: center;
     padding: 1rem;
-    background-color: rgba(76, 46, 5, 0.55);
+    background-color: rgba(5, 76, 18, 0.55);
 }
 
 .submit-message.show {
