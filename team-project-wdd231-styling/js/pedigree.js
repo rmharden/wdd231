@@ -1,4 +1,4 @@
-import { loadPeople } from "./people-storage.mjs";
+import { loadPeople, sortPeople } from "./storage.js";
 import { populatePeopleDropdown } from "./people-dropdown.mjs";
 
 export function initPedigree() {
@@ -8,7 +8,7 @@ export function initPedigree() {
         return;
     }
 
-    const people = loadPeople();
+    const people = loadPeople().sort(sortPeople);
 
     populatePeopleDropdown(personSelect, people);
 
@@ -21,7 +21,7 @@ export function initPedigree() {
             return;
         }
 
-        console.log(selectedPerson);
+        displayPedigree(selectedPerson, people);
     });
 
     const dateElement = document.querySelector("#todaysDate");
