@@ -1,0 +1,139 @@
+/* Family Group Record print stylesheet. */
+
+@page {
+    size: letter portrait;
+    margin: 0.45in;
+}
+
+@media print {
+
+    html,
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 9pt;
+        line-height: 1.35;
+    }
+
+    .site-header,
+    .site-footer,
+    .skip-link,
+    #print-record {
+        display: none !important;
+    }
+
+    main {
+        display: block;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .card,
+    .card.record-card {
+        padding: 0;
+        background: #ffffff !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    .record-toolbar {
+        display: block;
+        margin: 0 0 6px;
+    }
+
+    .record-heading {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: flex-end;
+        gap: 12px;
+    }
+
+    .record-heading .card-title {
+        margin: 0;
+        font-size: 13pt;
+        line-height: 1.1;
+        white-space: nowrap;
+    }
+
+    #record-info {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 14px;
+        margin: 0;
+    }
+
+    #record-info p {
+        margin: 0;
+        font-size: 8pt;
+        white-space: nowrap;
+    }
+
+    .table-scroll {
+        overflow: visible !important;
+    }
+
+    .record-card table {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+        border-collapse: collapse;
+        table-layout: fixed;
+        break-inside: avoid;
+    }
+
+    .record-card th,
+    .record-card td {
+        padding: 3px 4px;
+        color: #000000 !important;
+        background: #ffffff !important;
+        border: 1px solid #000000 !important;
+        font-size: 8pt;
+        text-align: left;
+        vertical-align: top;
+        overflow-wrap: break-word;
+    }
+
+    .record-card thead th,
+    .record-card thead td {
+        color: #000000 !important;
+        background: #ffffff !important;
+        font-weight: 700;
+    }
+
+    /* Dropdowns are replaced by the plain text name */
+    .record-card select,
+    .record-card label[for] {
+        display: none !important;
+    }
+
+    .record-card .name {
+        margin: 0;
+        font-weight: 700;
+    }
+
+    .husband-section,
+    .wife-section,
+    .children-section {
+        margin-bottom: 10px;
+    }
+
+    .children-section:last-child {
+        margin-bottom: 0;
+    }
+
+    .empty-row {
+        height: 18px;
+    }
+
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+        border-radius: 0 !important;
+    }
+}
