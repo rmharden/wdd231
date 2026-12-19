@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home: Heritage Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand">
+                <img src="images/tree.png" alt="Heritage Explorer tree logo">
+                <h1>Heritage Explorer</h1>
+            </div>
+
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">
+                <span class="nav-toggle-icon icon-open" aria-hidden="true">☰</span>
+                <span class="nav-toggle-icon icon-close" aria-hidden="true">✕</span>
+                <span class="nav-toggle-label">Menu</span>
+            </button>
+
+            <nav class="site-nav" aria-label="Main">
+                <ul class="main-nav" id="main-nav">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="pedigree.html">Pedigree</a></li>
+                    <li><a href="family-group.html">Record</a></li>
+                    <li><a href="heritage.html">Heritage</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="card" aria-labelledby="overview-heading">
+            <h2 class="card-title" id="overview-heading">Family Overview</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3 id="totalPeople">0</h3>
+                    <p>People</p>
+                </div>
+                <div class="stat-box">
+                    <h3 id="totalGenerations">0</h3>
+                    <p>Generations</p>
+                </div>
+                <div class="stat-box">
+                    <h3 id="totalCountries">0</h3>
+                    <p>Countries</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card" aria-labelledby="preview-heading">
+            <h2 class="card-title" id="preview-heading">Pedigree Preview</h2>
+            <div id="pedigreePreview"></div>
+        </section>
+
+        <section class="card" aria-labelledby="heritage-heading">
+            <h2 class="card-title" id="heritage-heading">Heritage Estimate</h2>
+            <div class="chart-container">
+                <div id="donutChart" class="donut-chart" role="img" aria-label="Heritage estimate chart">
+                    <div class="donut-center">Heritage</div>
+                </div>
+                <ul id="heritageLegend" class="legend" aria-label="Heritage estimate by country"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>2026 Heritage Explorer</p>
+    </footer>
+</body>
+
+</html>
